@@ -29,5 +29,5 @@ See also the list of [contributors :link:][contributors-url] who participated in
 <!-- Markdown link & img dfn's -->
 [semver-url]: http://semver.org/
 [issues-url]: https://github.com/pawellinkshell/knowledge/issues
-[code-of-conduct-url]: https://github.com/pawellinkshell/knowledge/edit/master/templates/CODE_OF_CONDUCT.md
+[code-of-conduct-url]: https://github.com/pawellinkshell/knowledge/blob/master/templates/CODE_OF_CONDUCT.md
 [contributors-url]: https://github.com/pawellinkshell/knowledge/contributors
