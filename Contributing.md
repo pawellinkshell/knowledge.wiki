@@ -18,7 +18,7 @@ Please note we have a [code of conduct :link:][code-of-conduct-url], please foll
 
 ## How to contribute
 
-1. Fork it (<https://github.com/pawellinkshell/knowledge/fork>)
+1. Fork it (<https://github.com/pawellinkshell/knowledge/fork>) <!-- CHANGE_ME ******************************* -->
 2. Create your feature branch (`git checkout -b feature/fooBar`)
 3. Commit your changes (`git commit -am 'Add some fooBar'`)
 4. Push to the branch (`git push origin feature/fooBar`)
@@ -27,7 +27,10 @@ Please note we have a [code of conduct :link:][code-of-conduct-url], please foll
 See also the list of [contributors :link:][contributors-url] who participated in this project. 
 
 <!-- Markdown link & img dfn's -->
-[semver-url]: http://semver.org/
+<!-- CHANGE ME!! ********************************************************************************************** -->
 [issues-url]: https://github.com/pawellinkshell/knowledge/issues
-[code-of-conduct-url]: https://github.com/pawellinkshell/knowledge/blob/master/templates/CODE_OF_CONDUCT.md
 [contributors-url]: https://github.com/pawellinkshell/knowledge/contributors
+
+<!-- DON'T TOUCH UNDER PLEASE, IT'S OK -->
+[semver-url]: http://semver.org/
+[code-of-conduct-url]: https://github.com/pawellinkshell/knowledge/blob/master/templates/CODE_OF_CONDUCT.md
