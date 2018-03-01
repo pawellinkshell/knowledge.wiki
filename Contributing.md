@@ -13,6 +13,7 @@ Please note we have a [code of conduct :link:][code-of-conduct-url], please foll
    variables, exposed ports, useful file locations and container parameters.
 3. Increase the version numbers in any examples files and the README.md to the new version that this
    Pull Request would represent. The versioning scheme we use is [SemVer :link:][semver-url].
+   For the versions available, see the [tags on this repository 🔖 ][tags-url]. 
 4. You may merge the Pull Request in once you have the sign-off of two other developers, or if you 
    do not have permission to do that, you may request the second reviewer to merge it for you.
 
@@ -27,10 +28,8 @@ Please note we have a [code of conduct :link:][code-of-conduct-url], please foll
 See also the list of [contributors :link:][contributors-url] who participated in this project. 
 
 <!-- Markdown link & img dfn's -->
-<!-- CHANGE ME!! ********************************************************************************************** -->
-[issues-url]: https://github.com/pawellinkshell/knowledge/issues
-[contributors-url]: https://github.com/pawellinkshell/knowledge/contributors
-
-<!-- DON'T TOUCH UNDER PLEASE, IT'S OK -->
+[issues-url]: ../../issues
+[contributors-url]: ../../contributors
+[tags-url]: ../../tags
 [semver-url]: http://semver.org/
 [code-of-conduct-url]: https://github.com/pawellinkshell/knowledge/blob/master/templates/CODE_OF_CONDUCT.md
