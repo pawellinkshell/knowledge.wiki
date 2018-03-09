@@ -1,4 +1,0 @@
-- [ ] Have I project code style formatter?
-- [x] Venus
-- [x] Earth (Orbit/Moon)
-- [x] Mars
