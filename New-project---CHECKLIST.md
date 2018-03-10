@@ -8,6 +8,7 @@
   - [ ] `Code of conduct` is added and badge URL is proper?
   - [ ] URL for `Contribute ME` badge is proper?
   - [ ] URL for `Release ME` badge is proper?
+- [ ] Create `WORKLOG.md` from template file for keeping tracking time
 
 ## On Travis-CI:
 
@@ -59,5 +60,4 @@
 - [ ] Add `Procfile` file for deploy on **Heroku**
 
 ### For maintenance purposes:
-- [ ] Add `WORKLOG.md` file for keeping tracking time
-- [ ] Add `CHANGELOG.md` file for 
+- [ ] Add `CHANGELOG.md` file for release purposes
