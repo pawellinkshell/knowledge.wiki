@@ -1,11 +1,27 @@
+## On Github:
 - [ ] Create repository on Github
   - [ ] Create `heroku`(for Java based apps)  or `gh-pages` (for assets based apps/sites) branch - for automatical deploy purposes
   - [ ] Block `git push master` set restrictions for it on Github. Promote **Pull-request** policy
+  - [ ] Block `git push release` set restrictions for it on Github. Promote **Pull-request** policy
 - [ ] Create `README.md`
   - [ ] `License` is added and badge URL is proper?
   - [ ] `Code of conduct` is added and badge URL is proper?
   - [ ] URL for `Contribute ME` badge is proper?
   - [ ] URL for `Release ME` badge is proper?
+
+## On Heroku:
+- [ ] Create new pipeline for new project naming as `pl-pawel-linkshell-_PROJECT_NAME_`
+### Production purposes
+- [ ] Add new application named as `prod-pl-plinkshell-_PROJECT_NAME_`
+- [ ] Set autodeploy with CI checkbox for `prod-pl-plinkshell-_PROJECT_NAME_` app using `release` branch
+### Development purposes
+- [ ] Add new application named as `dev-pl-plinkshell-_PROJECT_NAME_`
+- [ ] Set autodeploy with CI checkbox for `dev-pl-plinkshell-_PROJECT_NAME_` app using `heroku` branch
+- [ ] Click on `Move app to development`
+
+
+## On local machine:
+- [ ] Clone repository from **Github.com** into `workspace\YOUR_PROJECT`
 - [ ] Create MVN module choosing from:
 * **Normal** module 
  
@@ -25,6 +41,19 @@
 
 - [ ] Copy `pom.xml` from template and change _CHANGE_ME_ placeholders
 - [ ] **[OPTIONAL]** If is a **Webapp** module update `web.xml` file. Be carefull to not change packaging from `war `to `jar` in `pom.xml`
-- [ ] Put `intellij-java-google-style.xml` into `%USERPROFILE%\.IntelliJIdea\config\codestyles`
+
+## For IDE purposes:
+- [ ] Put `intellij-java-google-style.xml` from `knowledge` repository into `%USERPROFILE%\.IntelliJIdea\config\codestyles`
 - [ ] Set google code style in IntelliJ `Settings -> Code Style -> Scheme -> GoogleStyle`
+
+## For GIT purposes:
 - [ ] Add `.gitignore` file with project specific rules
+
+## For deploy purposes:
+- [ ] Add `.env` file with `KEY=VALUE` input for **Heroku**
+- [ ] Add `Procfile` file for deploy on **Heroku**
+
+
+## For maintenance purposes:
+- [ ] Add `WORKLOG.md` file for keeping tracking time
+- [ ] Add `CHANGELOG.md` file for 
