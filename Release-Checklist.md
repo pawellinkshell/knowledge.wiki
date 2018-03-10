@@ -10,6 +10,7 @@
 - [ ] Make `GO/NO GO` decision
 
 ### Release operations:
+- [ ] Checkout into release branch (`heroku` or `gh-pages`)
 - [ ] Update `README.md` in context of technical usages
 - [ ] Update `CHANGELOG.md` for creating Release notes
 - [ ] Bump version in `pom.xml` or `package.json`
