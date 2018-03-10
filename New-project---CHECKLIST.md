@@ -9,6 +9,9 @@
   - [ ] URL for `Contribute ME` badge is proper?
   - [ ] URL for `Release ME` badge is proper?
 
+## On Travis-CI:
+
+
 ## On Heroku:
 - [ ] Create new pipeline for new project naming as `pl-pawel-linkshell-_PROJECT_NAME_`
 ### Production purposes
@@ -21,6 +24,8 @@
 
 
 ## On local machine:
+
+### To start
 - [ ] Clone repository from **Github.com** into `workspace\YOUR_PROJECT`
 - [ ] Create MVN module choosing from:
 * **Normal** module 
@@ -42,18 +47,17 @@
 - [ ] Copy `pom.xml` from template and change _CHANGE_ME_ placeholders
 - [ ] **[OPTIONAL]** If is a **Webapp** module update `web.xml` file. Be carefull to not change packaging from `war `to `jar` in `pom.xml`
 
-## For IDE purposes:
+### For IDE purposes:
 - [ ] Put `intellij-java-google-style.xml` from `knowledge` repository into `%USERPROFILE%\.IntelliJIdea\config\codestyles`
 - [ ] Set google code style in IntelliJ `Settings -> Code Style -> Scheme -> GoogleStyle`
 
-## For GIT purposes:
+### For GIT purposes:
 - [ ] Add `.gitignore` file with project specific rules
 
-## For deploy purposes:
+### For deploy purposes:
 - [ ] Add `.env` file with `KEY=VALUE` input for **Heroku**
 - [ ] Add `Procfile` file for deploy on **Heroku**
 
-
-## For maintenance purposes:
+### For maintenance purposes:
 - [ ] Add `WORKLOG.md` file for keeping tracking time
 - [ ] Add `CHANGELOG.md` file for 
