@@ -7,3 +7,4 @@
 6. [Mikado method](http://www.methodsandtools.com/archive/mikado.php)
 7. [To the cloud](https://www.heroku.com/)
 8. Development tasks based on [gitmoji](https://gitmoji.carloscuesta.me)
+9. Versioning with [SemVer](https://semver.org/)
