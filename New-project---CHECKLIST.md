@@ -64,3 +64,4 @@
 
 ### For CI purposes:
 - [ ] Add `travis.yml` file from templates to pass contract on Travis-CI
+- [ ] Call `travis encrypt YOUR_PRIVATE_TOKEN_CREATED_ON_SONAR_CLOUD` to generate secure token and paste into `travis.yml`
