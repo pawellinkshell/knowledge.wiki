@@ -61,3 +61,6 @@
 
 ### For maintenance purposes:
 - [ ] Add `CHANGELOG.md` file for release purposes
+
+### For CI purposes:
+- [ ] Add `travis.yml` file from templates to pass contract on Travis-CI
