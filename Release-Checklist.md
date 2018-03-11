@@ -14,6 +14,12 @@
 - [ ] Update `README.md` in context of technical usages
 - [ ] Update `CHANGELOG.md` for creating Release notes
 - [ ] Bump version in `pom.xml` or `package.json`
+  * **pom.xml**
+    * `mvn build-helper:parse-version versions:set -DnewVersion=${parsedVersion.majorVersion}.${parsedVersion.minorVersion}.${parsedV
+ersion.nextIncrementalVersion} versions:commit
+`
+  * **package.json**
+    * NOT_YET_KNOW
 - [ ] Add production `url` for `pom.xml` or `package.json`
 - [ ] Commit whole things
 - [ ] Add git tag same like in bumped version
