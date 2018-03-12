@@ -33,3 +33,4 @@
 14. Principle of least astonishment
 15. Law of Demeter
 16. Holywood Principle
+17. Convention over configuration
