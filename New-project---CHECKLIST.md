@@ -1,8 +1,27 @@
 ## On Github:
 - [ ] Create repository on Github
   - [ ] Create `heroku`(for Java based apps)  or `gh-pages` (for assets based apps/sites) branch - for automatical deploy purposes
-  - [ ] Block `git push master` set restrictions for it on Github. Promote **Pull-request** policy
-  - [ ] Block `git push release` set restrictions for it on Github. Promote **Pull-request** policy
+  - [ ] Create `release` and `develop` branches
+  - [ ] For `master` branch in **Settings -> Branches** set:
+    * Protect this branch
+    * Require status checks to pass before merging
+    * Require branches to be up to date before merging
+    * continuous-integration/travis-ci
+  - [ ] For `release` branch in **Settings -> Branches** set:
+    * Protect this branch
+    * Require status checks to pass before merging
+    * Require branches to be up to date before merging
+    * continuous-integration/travis-ci
+  - [ ] For `heroku` branch in **Settings -> Branches** set:
+    * Protect this branch
+    * Require status checks to pass before merging
+    * continuous-integration/travis-ci
+  - [ ] For `develop` branch in **Settings -> Branches** set:
+    * Protect this branch
+    * Require pull request reviews before merging
+    * Require status checks to pass before merging
+    * Require branches to be up to date before merging
+    * continuous-integration/travis-ci
 - [ ] Create `README.md`
   - [ ] `License` is added and badge URL is proper?
   - [ ] `Code of conduct` is added and badge URL is proper?
@@ -11,7 +30,9 @@
 - [ ] Create `WORKLOG.md` from template file for keeping tracking time
 
 ## On Travis-CI:
-
+- [ ] Click on **Sync account** button to fetch repository data
+- [ ] Switch-on our public repository on which we are working for CI purposes
+- [ ] Click on **More options -> Settings** and switch-off **Build pushed pull requests**
 
 ## On Heroku:
 - [ ] Create new pipeline for new project naming as `pl-pawel-linkshell-_PROJECT_NAME_`
