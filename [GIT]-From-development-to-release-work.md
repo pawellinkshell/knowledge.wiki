@@ -18,7 +18,7 @@
 1. Bump `pom.xml` or/and `package.json` file for versioning purposes
 2. Create/update `CHANGELOG.md` for keeping a light documentation
 3. Create a light tag with version `X.X.X`
-4. Commit and add new changes by messaging "Release vX.X.X version :rocket:"
+4. Commit and add new changes by messaging "**Release vX.X.X version** :rocket:"
 5. Push changes on `heroku` branch
 6. Push `heroku` into `release` branch
 7. Check CI for unexpected malfunctions
