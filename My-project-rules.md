@@ -34,3 +34,7 @@
 15. Law of Demeter
 16. Holywood Principle
 17. Convention over configuration
+
+## Technical concepts
+1. Eliminate `NullPointerExceptions` (NPEs) in your Java code by adding `@Nullable` annotations in your code wherever a field, method parameter, or return value may be `null`
+2. Use Lombok annotations to improve fast coding
