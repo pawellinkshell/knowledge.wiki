@@ -34,6 +34,11 @@
 15. Law of Demeter
 16. Holywood Principle
 17. Convention over configuration
+18. Boy Scout Ruler
+19. Minimize upfront design
+20. Don't reinvent the wheel
+21. SLAP (Single Level of Abstraction)
+22. Keep separation of concerns
 
 ## Technical concepts
 1. Eliminate `NullPointerExceptions` (NPEs) in your Java code by adding `@Nullable` annotations in your code wherever a field, method parameter, or return value may be `null`
