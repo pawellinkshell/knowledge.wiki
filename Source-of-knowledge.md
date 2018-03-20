@@ -8,6 +8,7 @@ inspired by:
 
 ## Influential books:
 - [x] "Clean Code" by Robert C. Martin
+- [ ] "Code Complete 2nd edition" by Steve McConnel
 - [x] "Core Java" (both toms) by Cay S. Horstmann
 - [ ] "Effective Java 3rd edition" by Joshua Bloch
 - [ ] "97 things every programmer should know" by Kevlin Henney 
