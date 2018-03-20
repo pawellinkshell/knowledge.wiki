@@ -7,8 +7,9 @@ inspired by:
   * [AWESOME - Java](https://github.com/akullpp/awesome-java)
 
 ## Influential books:
-* "Clean Code" by Robert C. Martin
-* "Core Java" (both toms) by Cay S. Horstmann
-* "Effective Java" by Joshua Bloch
-* "97 things every programmer should know" by Kevlin Henney 
-* "Java Concurrency in Practice" by  B. Goetz, T. Peierls, J. Bloch, J. Bowbeer, D. Holmes, D. Lea
+- [x] "Clean Code" by Robert C. Martin
+- [x] "Core Java" (both toms) by Cay S. Horstmann
+- [ ] "Effective Java 3rd edition" by Joshua Bloch
+- [ ] "97 things every programmer should know" by Kevlin Henney 
+- [ ] "Java Concurrency in Practice" by  B. Goetz, T. Peierls, J. Bloch, J. Bowbeer, D. Holmes, D. Lea
+- [ ] "97 things every Java programmer should know" by Kevlin Henney 
