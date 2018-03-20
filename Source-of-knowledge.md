@@ -11,3 +11,4 @@ inspired by:
 * "Core Java" (both toms) by Cay S. Horstmann
 * "Effective Java" by Joshua Bloch
 * "97 things every programmer should know" by Kevlin Henney 
+* "Java Concurrency in Practice" by  B. Goetz, T. Peierls, J. Bloch, J. Bowbeer, D. Holmes, D. Lea
