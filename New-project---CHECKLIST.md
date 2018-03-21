@@ -34,6 +34,35 @@
 - [ ] Switch-on our public repository on which we are working for CI purposes
 - [ ] Click on **More options -> Settings** and switch-off **Build pushed pull requests**
 
+## On CodeClimate:
+- [ ] Go to the project `Settings` -> `Plugins` and check follow plugins:
+* Checkstyle
+* CSSLint
+* ESLint
+* Node Security Project
+* PMD
+* ShellCheck
+* StyleLint
+- [ ] Go to the project `Settings` -> `Exclude patterns` and paste follow snipet:
+```
+config/
+db/
+dist/
+features/
+**/node_modules/
+script/
+**/spec/
+**/test/
+**/tests/
+Tests/
+**/vendor/
+**/*_test.go
+**/*.d.ts
+.mvn/
+mvnw
+mvnw.cmd
+```
+
 ## On Heroku:
 - [ ] Create new pipeline for new project naming as `pl-pawel-linkshell-_PROJECT_NAME_`
 ### Production purposes
