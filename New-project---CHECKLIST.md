@@ -62,6 +62,12 @@ Tests/
 mvnw
 mvnw.cmd
 ```
+## On Codacy:
+- [ ] Go to the project `Code patterns` and switch on available code patterns for analysis
+- [ ] Go to the project `Settings` -> `Ignored Files` and select follow directories
+```
+.mvn
+```
 
 ## On Heroku:
 - [ ] Create new pipeline for new project naming as `pl-pawel-linkshell-_PROJECT_NAME_`
