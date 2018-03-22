@@ -84,7 +84,9 @@ mvnw.cmd
 
 ### To start
 - [ ] Clone repository from **Github.com** into `workspace\YOUR_PROJECT`
-- [ ] Create MVN module choosing from:
+- [ ] Copy `pom.xml` from template and change _CHANGE_ME_ placeholders. This is super/parent pom.xml, which will have information about module and its sub `pom.xml` files
+- [ ] Create new module by creating folder
+- [ ] In already created folder, next is create MVN module choosing from:
 * **Normal** module 
  
   * `mvn archetype:generate -DartifactId=_APP_NAME_ -DgroupId=pl.pawellinkshell -Dpackage=pl.pawellinkshell -Dversion=0.1.0 -DarchetypeVersion=1.1 -DinteractiveMode=false`
@@ -101,9 +103,10 @@ mvnw.cmd
     * https://start.spring.io/
     * Or through your IDE (e.g. IntelliJ)
 
-- [ ] Copy `pom.xml` from template and change _CHANGE_ME_ placeholders
+
 - [ ] **[OPTIONAL]** If is a **Webapp** module update `web.xml` file. Be carefull to not change packaging from `war `to `jar` in `pom.xml`
 
+- [ ] Every new module, should be separated and added to super/parent `pom.xml` file
 ### For IDE purposes:
 - [ ] Put `intellij-java-google-style.xml` from `knowledge` repository into `%USERPROFILE%\.IntelliJIdea\config\codestyles`
 - [ ] Set google code style in IntelliJ `Settings -> Code Style -> Scheme -> GoogleStyle`
