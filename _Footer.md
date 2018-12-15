@@ -81,7 +81,16 @@ just edit `.git/info/exclude`
 ***
 
 ### Using `reflog` when you screw up the `rebase` command
+#### To check history of whole commands and we can back to history by two options
 > git reflog
+
+#### 1) Now we can `checkout` into proper branch
+> git checkout HEAD@{3} 
+
+Now you create a new branch / delete the old one / try the rebase
+
+#### 2) Direct reset to a point in your `reflog`, but only do this if you're 100% sure it's what you wany to do:
+> git reset --hard HEAD@{3}
 
 ***
 
@@ -90,3 +99,14 @@ just edit `.git/info/exclude`
 > git revert HEAD~1
 
 > git push
+
+
+***
+
+### List and edit the current configuration
+> git config --list
+
+***
+
+### Rebasing branch with running test
+> 
