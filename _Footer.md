@@ -1,4 +1,92 @@
-Git knowledge of work:
+# Git knowledge of work:
 
-# Set core editor for git, **Sublime Text 3**:
+### Set-up SSH for git:
+##### check first the list of SSH keys:
+>ls -al ~/.ssh
+
+##### if you have not any SSH key, so generate it:
+>ssh-keygen
+
+***
+
+### Setting username and email:
+> git config --global user.name "Pawel Linkshell"
+
+> git config --global user.email "pawel.linkshell@gmail.com"
+
+***
+
+### Set core editor for git, `Sublime Text 3`:
 > git config --global core.editor "subl -n -w"
+
+***
+
+### Oneline log
+> git log --oneline
+
+> git log -2 --oneline
+
+***
+
+### Clear already commited files, but included in `.gitignore`
+#### First remove from index
+> git rm --cached <file>
+
+#### Re-add everything
+> git add .
+
+#### Commit, if anything changed. You should see only deletions
+> git commit -m 'Message'
+
+#### Udpate the remote
+> git push origin master
+
+***
+
+### Ignore files locally without commiting ignore rules
+just edit `.git/info/exclude`
+
+***
+
+### Show files ignored by `.gitignore`
+> git status --ignored
+
+***
+
+### Using `meld` to see all modifications in the working directory
+#### will show the working direcotry changes
+> git difftool -t meld --dir-diff
+
+#### will show the differences between 2 specific commits
+> git difftool -t meld --dir-diff [COMMIT_A] [COMMIT_B]
+
+***
+
+### Return to previous commit
+#### Temporarily jump back to that commit, detach your head with:
+> git checkout [COMMIT]
+
+#### To `roll back` to a previous commit while keeping the changes:
+> git reset --soft [COMMIT]
+
+#### To `roll back` to the `last` commit
+> git reset --soft HEAD~
+
+#### To permanently discard any changes made after a specific commit:
+> git reset --hard [COMMIT]
+
+#### To permanenty discard any changes made after the `last` commit:
+> git reset --hard HEAD~
+
+***
+
+### Using `reflog` when you screw up the `rebase` command
+> git reflog
+
+***
+
+### Revert some existing commits
+#### To revert existing commits, even those commits have been pushed to a remote repository
+> git revert HEAD~1
+
+> git push
