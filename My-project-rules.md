@@ -39,6 +39,7 @@
 20. Don't reinvent the wheel
 21. SLAP (Single Level of Abstraction)
 22. Keep separation of concerns
+23. Object Calisthenics 
 
 ## Technical concepts
 1. Eliminate `NullPointerExceptions` (NPEs) in your Java code by adding `@Nullable` annotations in your code wherever a field, method parameter, or return value may be `null`
