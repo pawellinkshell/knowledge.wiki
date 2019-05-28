@@ -63,6 +63,8 @@
     2. SDP - Stable-Dependencies Principle
     3. SAP - Stable-Abstractions Principle
 
+26. DbC - Design by Contract
+
 ## Technical concepts
 1. Eliminate `NullPointerExceptions` (NPEs) in your Java code by adding `@Nullable` annotations in your code wherever a field, method parameter, or return value may be `null`
 2. Use Lombok annotations to improve fast coding
