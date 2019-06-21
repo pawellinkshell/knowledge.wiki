@@ -94,7 +94,7 @@ mvnw.cmd
 
 * **Webapp** module
 
-  * `mvn archetype:generate -DartifactId=_APP_NAME_ -DgroupId=pl.pawellinkshell -Dpackage=pl.pawellinkshell -Dversion=0.1.0 -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-webapp -DarchetypeVersion=1.0 -DinteractiveMode=false`
+  * `mvn archetype:generate -DartifactId=_APP_NAME_ -DgroupId=pl.pawellinkshell -Dpackage=pl.pawellinkshell -Dversion=0.1.0 -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-webapp -DarchetypeVersion=1.4 -DinteractiveMode=false`
   * `mvn -N io.takari:maven:wrapper`
 
 * **SpringBoot** module
